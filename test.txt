@@ -1,0 +1,8 @@
+# GET картинка 200
+curl http://localhost:3000/200 --output 200.jpg
+
+# PUT нова картинка
+curl -X PUT http://localhost:3000/200 --data-binary "@200.jpg"
+
+# DELETE картинка
+curl -X DELETE http://localhost:3000/200
